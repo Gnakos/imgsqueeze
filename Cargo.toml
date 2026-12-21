@@ -1,0 +1,16 @@
+[package]
+name = "imgsqueeze"
+version = "0.5.0"
+edition = "2021"
+description = "Batch-convert images to WebP or AVIF in parallel, skipping work that is already done"
+license = "MIT"
+readme = "README.md"
+keywords = ["webp", "avif", "images", "cli", "batch"]
+categories = ["command-line-utilities"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+strip = true
